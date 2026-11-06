@@ -2,3 +2,4 @@
 - [RAG dependency compatibility](rag-dependency-compatibility.md) — reconcile legacy upstream LangChain pins without downgrading the agent or changing retrieval algorithms.
 - [Verified RAG activation](verified-rag-activation.md) — production activation requires approved identity bindings and genuine service verification, not just credentials or mocked tests.
 - [Preview private-file security](preview-file-security.md) — Git exclusions do not protect runtime files from HTTP filesystem routes; preserve separate preview access checks.
+- [Git release safety](git-release-safety.md) — scan outgoing history, export only reviewed files, and keep credential-bearing safety/checkpoint history local.

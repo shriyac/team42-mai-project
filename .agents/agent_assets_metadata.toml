@@ -1,0 +1,16 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "WlyE7m9nvLIlO1nmR32ZA"
+uri = "file://evaluation/report.md"
+type = "text"
+title = "LAGA Phase 9B evaluation report"
+description = "Q01–Q10 OFFLINE and LIVE results, explicit failure review, metric denominators and regression verification."
+logical_id = "ad41d878-b714-49a2-9d2c-abf91cf55d0e"
+content_hash = "sha256:a0d1f00380a7cff9812d1b35ff8c1b5c65fc4904498fd319e9c523b0cb105733"
+size = 12819
+mtime_ms = 1793983351858
+storage_uri = "gcs://replit-rams-assets-reed/rams/assets/repl:770dc5af-da76-46b8-a6c2-9198314ff68c/ad41d878-b714-49a2-9d2c-abf91cf55d0e/45c34e49-4e37-4aaf-8228-3fd9054879d0"
+storage_version_token = "1793983367561560"
+content_type = "text/markdown"
