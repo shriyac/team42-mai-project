@@ -7,13 +7,17 @@ VITE_LAGA_MODE = "api"
 VITE_LAGA_API_BASE = "/api/v1"
 
 [deployment]
-build = ["sh", "-c", "npm ci --include=dev && python -m pip install --target .pythonlibs/lib/python3.11/site-packages --upgrade \".[api]\" && npm run build"]
-run = ["node", "scripts/start-app.mjs"]
-deploymentTarget = "cloudrun"
+build = ["sh", "-c", "npm ci --include=dev && uv sync --frozen --extra api && npm run build"]
+run = ["uv", "run", "--no-sync", "node", "scripts/start-app.mjs"]
+deploymentTarget = "autoscale"
 
 [[ports]]
 localPort = 5000
 externalPort = 80
+
+[[ports]]
+localPort = 5099
+externalPort = 3000
 
 [nix]
 channel = "stable-25_05"
